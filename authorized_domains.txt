@@ -1,0 +1,2 @@
+# Add only domains you own or have explicit permission to assess.
+# Example: lab.example
